@@ -1,7 +1,7 @@
 {
-  "id": "notice-202612050359",
-  "title": "易刷课 1.1.99beta 已发布",
-  "body": "1.1.99beta 更新内容：\n· 下线全部统计上报，安装包内不再有任何令牌与账号标识\n· 公告通道改为优先国内可达线路，下发更快更稳\n· 刷课、检测点、自动找作业逻辑未改动\n\n点【知道了】进入下载页，装完点一次「开始刷课」。",
+  "id": "notice-202612050405",
+  "title": "易刷课更新",
+  "body": "1.2.0 已发布：修复了已知问题。\n\n点【知道了】进入下载页，装完点一次「开始刷课」。",
   "active": true,
   "forceUpdate": false,
   "kill": false,
@@ -9,5 +9,6 @@
   "deadline": 1796554800000,
   "minBuild": 0,
   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/base.apk",
-  "force": false
+  "force": false,
+  "onlyBelow": 200
 }

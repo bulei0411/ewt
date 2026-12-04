@@ -1,1 +1,15 @@
-{"id":"notice-3","title":"公告","body":"1","versionCode":160,"versionName":"1.1.60beta","apkUrl":"https://cdn.jsdelivr.net/gh/bulei0411/ewt@main/base.apk","active":true}
+{
+  "id": "notice-2026-12-05-1",
+  "title": "易刷课更新",
+  "body": "1.1.85beta：修复跨天任务拉取、检测点全自动、新作业自动发现、远程开关。",
+  "active": true,
+  "versionCode": 185,
+  "versionName": "1.1.85beta",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/bulei0411/ewt@main/base.apk",
+  "changelog": "1.1.85beta：修复跨天任务、检测点全自动、新作业自动发现、远程开关",
+  "forceUpdate": false,
+  "kill": false,
+  "killMsg": "服务已停用，请联系开发者",
+  "deadline": 1796554800000,
+  "minBuild": 0
+}

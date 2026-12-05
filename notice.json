@@ -1,7 +1,7 @@
 {
-  "id": "notice-202612050405",
-  "title": "易刷课更新",
-  "body": "1.2.0 已发布：修复了已知问题。\n\n点【知道了】进入下载页，装完点一次「开始刷课」。",
+  "id": "notice-202612051544",
+  "title": "易刷课使用提示",
+  "body": "经检验，少数机型无法自动切换课程。\n\n一门课程学习完成后，请手动点进易刷课，再点一次「开始刷课」，App 会接着学下一门。",
   "active": true,
   "forceUpdate": false,
   "kill": false,
@@ -10,5 +10,5 @@
   "minBuild": 0,
   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/base.apk",
   "force": false,
-  "onlyBelow": 200
+  "onlyBelow": 201
 }

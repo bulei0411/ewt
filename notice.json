@@ -1,14 +1,14 @@
 {
-  "id": "notice-202612112133",
-  "title": "易刷课试用期延长",
-  "body": "试用期延长至 12 月 15 日 19:00。\n\n如提示已到期，请安装最新版后继续使用。",
+  "id": "notice-202612112331",
+  "title": "易刷课 1.2.3 已发布",
+  "body": "版本号：1.2.3（202）\n更新内容：修复了已知问题。\n\n点【知道了】进入下载页，装完点一次「开始刷课」。",
   "active": true,
   "forceUpdate": false,
   "kill": false,
   "killMsg": "服务已停用，请联系开发者",
   "deadline": 1797332400000,
   "minBuild": 0,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/base.apk",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.3.apk",
   "force": false,
-  "onlyBelow": 202
+  "onlyBelow": 203
 }

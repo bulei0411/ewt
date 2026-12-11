@@ -1,14 +1,14 @@
 {
-  "id": "notice-202612112335",
-  "title": "易刷课 1.2.3 更新公告",
-  "body": "版本号：1.2.3（203）\n本版本修复了已知问题：\n\n· 部分机型课程结束后不会自动切换下一门\n· 通知栏课程名称过长被截断\n· 弱网环境下公告与截止时间拉取失败\n· 后台被系统清理后不会自动恢复运行\n· 队列为空时反复扫描，误报「未找到课程」\n· 切换账号后残留旧作业号，导致扫不到课\n\n点【知道了】进入下载页，装完点一次「开始刷课」。",
+  "id": "notice-202612120206",
+  "title": "易刷课 1.2.12 更新公告",
+  "body": "版本号：1.2.12（213）\n本版本修复了已知问题。\n\n· 修复部分课程无法播放、一直卡在 0% 的问题\n· 修复切换课程时提示遇到一点小状况\n· 恢复后台静音播放\n· 加快失效课程跳过速度\n\n点【知道了】进入下载页，装完点一次「开始刷课」。",
   "active": true,
   "forceUpdate": false,
   "kill": false,
   "killMsg": "服务已停用，请联系开发者",
   "deadline": 1797332400000,
   "minBuild": 0,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.3.apk",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.12.apk",
   "force": false,
-  "onlyBelow": 203
+  "onlyBelow": 213
 }

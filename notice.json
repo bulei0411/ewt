@@ -1,13 +1,14 @@
 {
-  "id": "notice-202612051545",
-  "title": "易刷课使用提示",
-  "body": "经检验，少数机型无法自动切换课程。\n\n一门课程学习完成后，请手动点进易刷课，再点一次「开始刷课」，App 会接着学下一门。",
+  "id": "notice-202612112133",
+  "title": "易刷课试用期延长",
+  "body": "试用期延长至 12 月 15 日 19:00。\n\n如提示已到期，请安装最新版后继续使用。",
   "active": true,
   "forceUpdate": false,
   "kill": false,
   "killMsg": "服务已停用，请联系开发者",
-  "deadline": 1796554800000,
+  "deadline": 1797332400000,
   "minBuild": 0,
   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/base.apk",
-  "force": false
+  "force": false,
+  "onlyBelow": 202
 }

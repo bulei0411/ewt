@@ -1,18 +1,18 @@
 {
-  "id": "notice-202612121232",
+  "id": "notice-202612121240",
   "active": true,
-  "title": "易刷课 1.2.19 更新公告",
-  "body": "版本号：1.2.19（220）\n本版本修复了已知问题。\n\n· 通知栏显示当前课程名称\n· 修复进度百分比一直为 0\n· 修复通知被调试日志刷屏\n· 修复部分机型打开即闪退\n\n下载打不开请换备用地址。",
+  "title": "易刷课 1.2.22 更新公告",
+  "body": "版本号：1.2.22（223）\n本版本修复了已知问题。\n\n· 通知栏显示课程名称与进度百分比\n· 修复进度一直显示 0%\n· 修复通知内容被日志覆盖\n· 修复刷完后无限重播\n· 增强后台稳定性\n\n下载打不开请换备用地址。",
   "urls": [
-    "https://gcore.jsdelivr.net/gh/bulei0411/ewt@main/ewt-1.2.19.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.19.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.19.apk"
+    "https://gcore.jsdelivr.net/gh/bulei0411/ewt@main/ewt-1.2.22.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.22.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.22.apk"
   ],
-  "url": "https://gcore.jsdelivr.net/gh/bulei0411/ewt@main/ewt-1.2.19.apk",
+  "url": "https://gcore.jsdelivr.net/gh/bulei0411/ewt@main/ewt-1.2.22.apk",
   "force": false,
   "kill": false,
   "killMsg": "服务已停用，请联系开发者",
   "deadline": 1797332400000,
   "minBuild": 0,
-  "onlyBelow": 220
+  "onlyBelow": 223
 }

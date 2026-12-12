@@ -1,14 +1,18 @@
 {
-  "id": "notice-202612121155",
-  "title": "易刷课 1.2.15 更新公告",
-  "body": "版本号：1.2.15（216）\n本版本修复了已知问题。\n\n· 修复开始刷课后一直提示没有可刷的课\n· 修复课程卡在 0% 不动\n· 修复切换课程时报错中断\n· 后台静音已恢复\n\n点【知道了】进入下载页，装完点一次「开始刷课」。",
+  "id": "notice-202612121211",
   "active": true,
-  "forceUpdate": false,
+  "title": "易刷课 1.2.16 更新公告",
+  "body": "版本号：1.2.16（217）\n本版本修复了已知问题。\n\n· 修复部分机型打开即闪退\n· 修复刷完后无限重播最后一节\n· 修复开始刷课后长时间无响应\n· 修复下载失败后无法再次收到更新提示\n\n下载若打不开，请点下方备用地址。",
+  "urls": [
+    "https://gcore.jsdelivr.net/gh/bulei0411/ewt@main/ewt-1.2.16.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.16.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.16.apk"
+  ],
+  "url": "https://gcore.jsdelivr.net/gh/bulei0411/ewt@main/ewt-1.2.16.apk",
+  "force": false,
   "kill": false,
   "killMsg": "服务已停用，请联系开发者",
   "deadline": 1797332400000,
   "minBuild": 0,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/bulei0411/ewt/main/ewt-1.2.15.apk",
-  "force": false,
-  "onlyBelow": 216
+  "onlyBelow": 217
 }
